@@ -1,0 +1,28 @@
+{
+  "input": "image:assets\\target_portrait.jpg",
+  "source": "assets\\source_face_front.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 1,
+  "elapsed_sec": 1.01,
+  "fps": 0.99,
+  "avg_frame_ms": 989.11,
+  "p95_frame_ms": 989.11,
+  "avg_write_ms": 4.5,
+  "avg_preview_ms": null,
+  "unaccounted_ms": 20.77,
+  "face_hit_rate": 1.0,
+  "faces_detected_total": 1,
+  "region_parser": {
+    "enabled": true,
+    "cache_enabled": true,
+    "cache_hits": 0,
+    "cache_miss": 0,
+    "parse_ms_avg": 6.35
+  },
+  "output": "C:\\AI\\live-faceswap\\outputs\\hyperswap_regionmask.mp4",
+  "mjpeg": null,
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

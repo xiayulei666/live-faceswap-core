@@ -1,0 +1,15 @@
+{
+  "A_tee开": {
+    "rms": 0.004316,
+    "peak": 0.038239,
+    "dbfs": -47.3,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\tee_A_on.wav"
+  },
+  "B_tee关": {
+    "rms": 0.003587,
+    "peak": 0.01236,
+    "dbfs": -48.9,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\tee_B_off.wav"
+  },
+  "结论": "两边都有声音，差异不大（0.0043 vs 0.0036）→ 需要更安静的现场再判"
+}

@@ -1,0 +1,18 @@
+﻿[ControlType.Window] name=视频通话 auto= cls=Chrome_WidgetWin_1
+  [ControlType.Pane] name=视频通话 auto= cls=RootView
+                [ControlType.Document] name= auto=RootWebArea cls=
+                  [ControlType.Text] name=一棵大树 auto= cls=
+                    [ControlType.Text] name=雷雨 auto= cls=
+                  [ControlType.Button] name=关闭麦克风 auto= cls=icon normal-disable-icon
+                  [ControlType.Text] name=关闭麦克风 auto= cls=
+                    [ControlType.Button] name=关闭视频 auto= cls=icon normal-icon normal-disable-icon
+                      [ControlType.Text] name=关闭视频 auto= cls=
+                  [ControlType.Button] name=屏幕共享 auto= cls=icon normal-icon
+                  [ControlType.Text] name=屏幕共享 auto= cls=
+                  [ControlType.Button] name=切换至宫格模式 auto= cls=icon normal-icon
+                  [ControlType.Text] name=宫格模式 auto= cls=
+                  [ControlType.Button] name=挂断 auto= cls=icon hangup-icon
+                  [ControlType.Text] name=退出通话 auto= cls=
+                  [ControlType.Text] name=05:04 auto= cls=
+                    [ControlType.Text] name=视频已开启 auto= cls=
+total=17

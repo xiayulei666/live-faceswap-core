@@ -1,0 +1,92 @@
+{
+  "width": 1600,
+  "height": 1200,
+  "voice_tab": {
+    "clientWidth": 1600,
+    "scrollWidth": 1600,
+    "scrollHeight": 1529,
+    "overflowX": false,
+    "overCount": 0,
+    "overSample": [],
+    "tabs": {
+      "display": "flex",
+      "gridColumn": "auto",
+      "rect": {
+        "x": 1220,
+        "y": 71,
+        "w": 380,
+        "h": 35
+      }
+    },
+    "parent": {
+      "display": "block",
+      "gtc": "none"
+    },
+    "panels": [
+      {
+        "id": "tabVoice",
+        "display": "block",
+        "w": 380,
+        "h": 1017,
+        "x": 1220
+      },
+      {
+        "id": "tabListen",
+        "display": "none",
+        "w": 0,
+        "h": 0,
+        "x": 0
+      }
+    ]
+  },
+  "shot_voice": [
+    "C:\\AI\\live-faceswap\\outputs\\diag\\窄屏1600_变声页签.png",
+    332618
+  ],
+  "monMsg": "正在监听：Voicemeeter Out B1（peak 0.8212 · 实时 -4.8 dBFS） · 播放延迟 0 ms",
+  "activeTab": [
+    "试听"
+  ],
+  "monitor_tab": {
+    "clientWidth": 1600,
+    "scrollWidth": 1600,
+    "scrollHeight": 1529,
+    "overflowX": false,
+    "overCount": 0,
+    "overSample": [],
+    "tabs": {
+      "display": "flex",
+      "gridColumn": "auto",
+      "rect": {
+        "x": 1220,
+        "y": 71,
+        "w": 380,
+        "h": 35
+      }
+    },
+    "parent": {
+      "display": "block",
+      "gtc": "none"
+    },
+    "panels": [
+      {
+        "id": "tabVoice",
+        "display": "none",
+        "w": 0,
+        "h": 0,
+        "x": 0
+      },
+      {
+        "id": "tabListen",
+        "display": "block",
+        "w": 380,
+        "h": 345,
+        "x": 1220
+      }
+    ]
+  },
+  "shot_monitor": [
+    "C:\\AI\\live-faceswap\\outputs\\diag\\窄屏1600_试听页签.png",
+    272579
+  ]
+}

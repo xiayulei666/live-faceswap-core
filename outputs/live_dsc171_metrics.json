@@ -1,0 +1,16 @@
+{
+  "input": "camera:0",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_dsc171.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 2545,
+  "elapsed_sec": 120.37,
+  "fps": 21.14,
+  "avg_frame_ms": 33.82,
+  "p95_frame_ms": 39.06,
+  "faces_detected_total": 2545,
+  "output": "C:\\AI\\live-faceswap\\outputs\\live_dsc171.mp4",
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

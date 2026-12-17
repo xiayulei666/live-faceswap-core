@@ -1,0 +1,123 @@
+[
+  {
+    "name": "A 当前配置(CUDA增强+解析+缓存)",
+    "fps": 11.64,
+    "frame_ms": 82.61,
+    "hit": 1.0,
+    "write_ms": 2.99,
+    "unaccounted_ms": 0.33,
+    "mjpeg_encode_ms": null,
+    "fine": {
+      "detect_ms": 3.93,
+      "enhance_ms": 33.15,
+      "enhance_paste_ms": 7.69,
+      "enhance_tone_ms": 3.65,
+      "parse_ms": 6.08,
+      "swap_model_ms": 13.68,
+      "tone_ms": 0.78
+    },
+    "seg_sum": 68.96,
+    "other_in_frame": 13.65,
+    "wall": 12.9
+  },
+  {
+    "name": "B 加TensorRT增强",
+    "fps": 12.8,
+    "frame_ms": 74.71,
+    "hit": 1.0,
+    "write_ms": 2.96,
+    "unaccounted_ms": 0.43,
+    "mjpeg_encode_ms": null,
+    "fine": {
+      "detect_ms": 4.06,
+      "enhance_ms": 25.08,
+      "enhance_paste_ms": 7.84,
+      "enhance_tone_ms": 3.73,
+      "parse_ms": 6.22,
+      "swap_model_ms": 13.35,
+      "tone_ms": 0.79
+    },
+    "seg_sum": 61.07,
+    "other_in_frame": 13.64,
+    "wall": 16.2
+  },
+  {
+    "name": "C 关人脸解析",
+    "fps": 12.58,
+    "frame_ms": 76.04,
+    "hit": 1.0,
+    "write_ms": 2.99,
+    "unaccounted_ms": 0.44,
+    "mjpeg_encode_ms": null,
+    "fine": {
+      "detect_ms": 4.0,
+      "enhance_ms": 33.15,
+      "enhance_paste_ms": 7.69,
+      "enhance_tone_ms": 3.7,
+      "swap_model_ms": 13.68,
+      "tone_ms": 0.77
+    },
+    "seg_sum": 62.99,
+    "other_in_frame": 13.05,
+    "wall": 12.1
+  },
+  {
+    "name": "D 关增强(只换脸)",
+    "fps": 33.62,
+    "frame_ms": 26.34,
+    "hit": 1.0,
+    "write_ms": 3.09,
+    "unaccounted_ms": 0.32,
+    "mjpeg_encode_ms": null,
+    "fine": {
+      "detect_ms": 3.96,
+      "swap_model_ms": 13.56,
+      "tone_ms": 0.76
+    },
+    "seg_sum": 18.28,
+    "other_in_frame": 8.06,
+    "wall": 5.8
+  },
+  {
+    "name": "E 关解析缓存(每帧重算)",
+    "fps": 9.13,
+    "frame_ms": 106.12,
+    "hit": 1.0,
+    "write_ms": 2.98,
+    "unaccounted_ms": 0.43,
+    "mjpeg_encode_ms": null,
+    "fine": {
+      "detect_ms": 3.99,
+      "enhance_ms": 33.13,
+      "enhance_paste_ms": 7.83,
+      "enhance_tone_ms": 3.76,
+      "parse_ms": 29.56,
+      "swap_model_ms": 13.55,
+      "tone_ms": 0.77
+    },
+    "seg_sum": 92.59,
+    "other_in_frame": 13.53,
+    "wall": 16.0
+  },
+  {
+    "name": "F TRT增强+关解析缓存",
+    "fps": 9.82,
+    "frame_ms": 98.4,
+    "hit": 1.0,
+    "write_ms": 3.0,
+    "unaccounted_ms": 0.42,
+    "mjpeg_encode_ms": null,
+    "fine": {
+      "detect_ms": 4.03,
+      "enhance_ms": 25.17,
+      "enhance_paste_ms": 7.92,
+      "enhance_tone_ms": 3.86,
+      "parse_ms": 29.62,
+      "swap_model_ms": 13.31,
+      "tone_ms": 0.79
+    },
+    "seg_sum": 84.7,
+    "other_in_frame": 13.7,
+    "wall": 18.8
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "B1": {
+    "rms": 0.094667,
+    "peak": 0.216705,
+    "dbfs": -20.5,
+    "dominant_hz": 0.0,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\tone_B1.wav"
+  },
+  "A1": {
+    "rms": 2.4e-05,
+    "peak": 3.1e-05,
+    "dbfs": -92.4,
+    "dominant_hz": 0.0,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\tone_A1.wav"
+  },
+  "结论": "测试音到了 B1 但没到 A1 → **A1 确实送不到物理设备**（Voicemeeter 的 A1 绑定/输出有问题）"
+}

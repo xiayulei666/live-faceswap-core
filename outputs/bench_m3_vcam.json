@@ -1,0 +1,5 @@
+{
+  "ok": false,
+  "error": "打不开虚拟摄像头: RuntimeError: 'obs' backend: virtual camera output could not be started\n'unitycapture' backend: No camera registered with this name.",
+  "frames_sent": 0
+}

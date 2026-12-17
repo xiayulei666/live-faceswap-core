@@ -1,0 +1,16 @@
+{
+  "input": "camera:0",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_clear.png",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 121,
+  "elapsed_sec": 10.31,
+  "fps": 11.73,
+  "avg_frame_ms": 79.01,
+  "p95_frame_ms": 94.71,
+  "faces_detected_total": 99,
+  "output": "C:\\AI\\live-faceswap\\outputs\\diag_soft.mp4",
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

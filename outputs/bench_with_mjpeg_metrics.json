@@ -1,0 +1,27 @@
+{
+  "input": "camera:0",
+  "source": "assets\\source_face_front.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 77,
+  "elapsed_sec": 10.64,
+  "fps": 7.23,
+  "avg_frame_ms": 114.51,
+  "p95_frame_ms": 118.6,
+  "avg_write_ms": 3.41,
+  "avg_preview_ms": 8.1,
+  "unaccounted_ms": 12.2,
+  "face_hit_rate": 1.0,
+  "faces_detected_total": 77,
+  "output": "C:\\AI\\live-faceswap\\outputs\\bench_with_mjpeg.mp4",
+  "mjpeg": {
+    "url": "http://127.0.0.1:13005/stream",
+    "snapshot_url": "http://127.0.0.1:13005/snapshot.jpg",
+    "clients": 0,
+    "encode_ms_avg": 1.87,
+    "encode_ms_p95": 2.02
+  },
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

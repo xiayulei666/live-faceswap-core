@@ -1,0 +1,23 @@
+# 本地环境（写死本机路径，不入库；按 INSTALL.md 重建）
+.venv/
+venv/
+
+# 模型权重（体积大且各有授权；按 requirement.md 自己放）
+models/
+
+# 运行期产物
+logs/
+.trash/
+outputs/*.mp4
+*.part
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

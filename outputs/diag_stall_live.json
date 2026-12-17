@@ -1,0 +1,24 @@
+{
+  "running": true,
+  "frames": 528,
+  "fps": 10.66,
+  "avg_frame_ms": 89.56,
+  "face_hit_rate": 1.0,
+  "faces_detected_total": 528,
+  "elapsed_sec": 47.0,
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_front.jpg",
+  "mjpeg_port": 13005,
+  "swap_enabled": true,
+  "passthrough": false,
+  "width": 1280,
+  "height": 720,
+  "timing": {
+    "detect_ms": 4.0,
+    "enhance_ms": 33.03,
+    "enhance_paste_ms": 5.9,
+    "enhance_tone_ms": 3.96,
+    "parse_ms": 3.79,
+    "swap_model_ms": 13.66,
+    "tone_ms": 0.86
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "默认播放设备_声音映射器": {
+    "rms": 0.087544,
+    "peak": 1.0,
+    "dbfs": -21.2,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\listen_Microsoft_声音映射器_-_Input.wav"
+  },
+  "Voicemeeter_A1母线": {
+    "rms": 1.5e-05,
+    "peak": 3.1e-05,
+    "dbfs": -96.7,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\listen_Voicemeeter_Out_A1_VB-Audio_Vo.wav"
+  },
+  "Voicemeeter_B1母线": {
+    "rms": 1.5e-05,
+    "peak": 3.1e-05,
+    "dbfs": -96.7,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\listen_Voicemeeter_Out_B1_VB-Audio_Vo.wav"
+  },
+  "耳机麦克风": "ERR Error opening InputStream: Invalid number of channels [PaErrorCode -9998]"
+}

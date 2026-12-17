@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "device": "OBS Virtual Camera",
+  "producer_device": "OBS Virtual Camera",
+  "frames_sent": 466729,
+  "real_frames": 51891,
+  "held_frames": 414805,
+  "slate_frames": 33,
+  "fps": 8.63,
+  "width": 1280,
+  "height": 720,
+  "stream": "http://127.0.0.1:13005/stream",
+  "error": null
+}

@@ -1,0 +1,20 @@
+{
+  "running": true,
+  "frames": 35302,
+  "fps": 6.33,
+  "avg_frame_ms": 148.19,
+  "face_hit_rate": 0.8017,
+  "faces_detected_total": 28302,
+  "elapsed_sec": 3742.6,
+  "source": "C:\\AI\\live-faceswap\\assets\\ComfyUI_00017.png",
+  "mjpeg_port": 13005,
+  "swap_enabled": true,
+  "passthrough": false,
+  "camera_lost": false,
+  "camera_lost_sec": 0.0,
+  "flip_mode": "output",
+  "video_delay_ms": 700,
+  "width": 1280,
+  "height": 720,
+  "timing": null
+}

@@ -1,0 +1,2 @@
+﻿16:24:15 hwnd=1705050 uia=C:\AI\live-faceswap\outputs\_chk_uia_qq_1705050_162414.txt
+16:25:40 hwnd=1969718 uia=C:\AI\live-faceswap\outputs\_chk_uia_qq_1969718_162540.txt

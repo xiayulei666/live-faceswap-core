@@ -1,0 +1,39 @@
+{
+  "input": "video:C:\\AI\\live-faceswap\\outputs\\resbench\\src_1440x2560.mp4",
+  "source": "C:\\AI\\live-faceswap\\assets\\ComfyUI_00005_ppjkk_1780915109.png",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 45,
+  "elapsed_sec": 3.13,
+  "fps": 14.37,
+  "avg_frame_ms": 68.26,
+  "p95_frame_ms": 148.3,
+  "avg_write_ms": null,
+  "avg_preview_ms": null,
+  "unaccounted_ms": 1.31,
+  "face_hit_rate": 0.3778,
+  "faces_detected_total": 17,
+  "swap_enabled": true,
+  "passthrough": false,
+  "region_parser": {
+    "enabled": true,
+    "cache_enabled": true,
+    "cache_hits": 16,
+    "cache_miss": 1,
+    "parse_ms_avg": 13.16
+  },
+  "output": null,
+  "mjpeg": null,
+  "fine_timing": {
+    "detect_ms": 7.91,
+    "enhance_ms": 11.72,
+    "enhance_paste_ms": 12.39,
+    "enhance_tone_ms": 2.27,
+    "parse_ms": 4.03,
+    "swap_model_ms": 5.68,
+    "tone_ms": 0.53
+  },
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

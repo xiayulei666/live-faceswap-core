@@ -1,0 +1,15 @@
+{
+  "A_试听开": {
+    "rms": 0.014969,
+    "peak": 0.377991,
+    "dbfs": -36.5,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\default_out_A_monitor_on.wav"
+  },
+  "B_试听关": {
+    "rms": 0.007679,
+    "peak": 0.055389,
+    "dbfs": -42.3,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\default_out_B_monitor_off.wav"
+  },
+  "结论": "耳机上的声音**不是我们的试听**（别的程序在放），两次都有信号"
+}

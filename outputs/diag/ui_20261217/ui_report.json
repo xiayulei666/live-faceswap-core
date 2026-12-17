@@ -1,0 +1,191 @@
+{
+  "desktop_metrics": {
+    "vw": 1600,
+    "vh": 900,
+    "docScrollH": 900,
+    "docClientH": 900,
+    "bodyOverflowY": "hidden",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 1600,
+      "h": 58,
+      "cx": 800,
+      "cy": 29
+    },
+    "cols": [
+      {
+        "cls": "",
+        "rect": {
+          "x": 16,
+          "y": 74,
+          "w": 340,
+          "h": 810,
+          "cx": 186,
+          "cy": 479
+        },
+        "scrollTop": 0,
+        "scrollH": 1779,
+        "clientH": 810,
+        "overflowY": "auto"
+      },
+      {
+        "cls": "",
+        "rect": {
+          "x": 372,
+          "y": 74,
+          "w": 832,
+          "h": 810,
+          "cx": 788,
+          "cy": 479
+        },
+        "scrollTop": 0,
+        "scrollH": 964,
+        "clientH": 810,
+        "overflowY": "auto"
+      },
+      {
+        "cls": "col-voice",
+        "rect": {
+          "x": 1220,
+          "y": 74,
+          "w": 380,
+          "h": 810,
+          "cx": 1410,
+          "cy": 479
+        },
+        "scrollTop": 0,
+        "scrollH": 1522,
+        "clientH": 810,
+        "overflowY": "auto"
+      }
+    ]
+  },
+  "wheel_scroll": {
+    "left": {
+      "wheel_at": [
+        186,
+        479
+      ],
+      "tops": [
+        960,
+        0,
+        0
+      ],
+      "docY": 0
+    },
+    "mid": {
+      "wheel_at": [
+        788,
+        479
+      ],
+      "tops": [
+        0,
+        154,
+        0
+      ],
+      "docY": 0
+    },
+    "right": {
+      "wheel_at": [
+        1410,
+        479
+      ],
+      "tops": [
+        0,
+        0,
+        712
+      ],
+      "docY": 0
+    }
+  },
+  "checks": {
+    "wheel_left": {
+      "self_scrolled": true,
+      "others_untouched": true,
+      "page_not_scrolled": true
+    },
+    "wheel_mid": {
+      "self_scrolled": true,
+      "others_untouched": true,
+      "page_not_scrolled": true
+    },
+    "wheel_right": {
+      "self_scrolled": true,
+      "others_untouched": true,
+      "page_not_scrolled": true
+    }
+  },
+  "shot_dark": [
+    "C:\\AI\\live-faceswap\\outputs\\diag\\ui_20261217\\控制台_深色_1600x900.png",
+    741436
+  ],
+  "theme_before": {
+    "text": "☀ 切到浅色",
+    "bodyClass": "",
+    "bg": "rgb(18, 20, 26)",
+    "cardBg": "rgb(27, 30, 39)",
+    "ls": null
+  },
+  "theme_after_click1": {
+    "text": "🌙 切到深色",
+    "bodyClass": "light",
+    "bg": "rgb(244, 246, 249)",
+    "fg": "rgb(27, 35, 48)",
+    "cardBg": "rgb(255, 255, 255)",
+    "headerBg": "rgb(255, 255, 255)",
+    "inputBg": "rgb(248, 250, 252)",
+    "inputFg": "rgb(27, 35, 48)",
+    "ls": "light",
+    "ok": true
+  },
+  "shot_light": [
+    "C:\\AI\\live-faceswap\\outputs\\diag\\ui_20261217\\控制台_浅色_1600x900.png",
+    743864
+  ],
+  "theme_after_reload": {
+    "bodyClass": "light",
+    "text": "🌙 切到深色",
+    "ls": "light",
+    "ok": true
+  },
+  "theme_after_click2": {
+    "bodyClass": "",
+    "text": "☀ 切到浅色",
+    "bg": "rgb(18, 20, 26)",
+    "ls": "dark",
+    "ok": true
+  },
+  "narrow_1000": {
+    "bodyOverflowY": "auto",
+    "bodyDisplay": "block",
+    "docScrollH": 3654,
+    "docClientH": 900,
+    "docScrollW": 985,
+    "docClientW": 985,
+    "cols": [
+      {
+        "overflowY": "visible",
+        "h": 1786,
+        "y": 74
+      },
+      {
+        "overflowY": "visible",
+        "h": 923,
+        "y": 74
+      },
+      {
+        "overflowY": "visible",
+        "h": 1761,
+        "y": 1877
+      }
+    ],
+    "ok": true
+  },
+  "shot_narrow": [
+    "C:\\AI\\live-faceswap\\outputs\\diag\\ui_20261217\\控制台_窄屏1000.png",
+    483959
+  ],
+  "js_errors": [],
+  "PASS": true
+}

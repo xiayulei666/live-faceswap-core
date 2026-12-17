@@ -1,0 +1,16 @@
+{
+  "input": "camera:0",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_clear.png",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 895,
+  "elapsed_sec": 30.34,
+  "fps": 29.5,
+  "avg_frame_ms": 30.18,
+  "p95_frame_ms": 45.84,
+  "faces_detected_total": 23,
+  "output": "C:\\AI\\live-faceswap\\outputs\\live_noenh.mp4",
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

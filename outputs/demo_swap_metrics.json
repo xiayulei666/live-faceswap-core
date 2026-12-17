@@ -1,0 +1,16 @@
+{
+  "input": "video:outputs\\demo_input.mp4",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_portrait.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 130,
+  "elapsed_sec": 10.04,
+  "fps": 12.95,
+  "avg_frame_ms": 71.74,
+  "p95_frame_ms": 86.68,
+  "faces_detected_total": 130,
+  "output": "C:\\AI\\live-faceswap\\outputs\\demo_swap.mp4",
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

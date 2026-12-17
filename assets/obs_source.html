@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!--
+  OBS「浏览器源」页面（由 live-faceswap 的 MJPEG 出口自动提供：
+     http://127.0.0.1:<port>/obs  —— 推荐直接用这个地址）
+
+  用法：
+    1. 终端跑：  python scripts\faceswap.py --source assets\source_face_front.jpg ^
+                    --input camera:0 --mode both --seconds 0 ^
+                    --mjpeg-port 13005 --enhance
+    2. OBS → 来源 → + → 浏览器
+       URL 填：http://127.0.0.1:13005/obs   （或 file:///C:/AI/live-faceswap/assets/obs_source.html）
+       宽度 1280 / 高度 720
+
+  ⚠ 为什么不能把 URL 直接填成 http://127.0.0.1:13005/stream：
+     MJPEG 流永远不会结束，浏览器的 load 事件也就永远不触发，
+     OBS 浏览器源会一直卡在「加载中」。所以要用这层 HTML 包一层。
+  ⚠ 这层页面里 img 的 src 是用 JS 之后再设的：这样页面能先正常 load 完，
+     再开始拉流（自动化工具/首帧时序都更稳）。
+  说明：OBS 的「虚拟摄像头」是只出不进的设备，外部程序写不进去，
+       所以走「浏览器源 + 本机 MJPEG」这条路；要给别人一个摄像头设备，
+       再让 OBS 的虚拟摄像头输出这路画面。
+-->
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    html, body { margin:0; padding:0; background:#000; overflow:hidden; width:100%; height:100%; }
+    img { width:100%; height:100%; object-fit:contain; display:block; }
+    #tip { position:absolute; inset:0; display:none; align-items:center; justify-content:center;
+           color:#ddd; font:16px/1.6 "Microsoft YaHei", sans-serif; text-align:center; }
+  </style>
+</head>
+<body>
+  <img id="cam" alt="live-faceswap stream">
+  <div id="tip">没收到画面<br>请先运行 live-faceswap（带 <code>--mjpeg-port __PORT__</code>）</div>
+  <script>
+    var img = document.getElementById('cam');
+    var tip = document.getElementById('tip');
+    // 先让页面 load 完，再拉流
+    setTimeout(function () {
+      img.src = 'http://127.0.0.1:__PORT__/stream';
+    }, 0);
+    img.onerror = function () { tip.style.display = 'flex'; };
+  </script>
+</body>
+</html>

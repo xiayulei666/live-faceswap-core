@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "waiting": true,
+  "error": null,
+  "device": "OBS Virtual Camera",
+  "frames_sent": 31,
+  "stream": "http://127.0.0.1:13005/stream"
+}

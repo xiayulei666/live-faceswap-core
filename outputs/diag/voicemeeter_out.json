@@ -1,0 +1,22 @@
+{
+  "files": [
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvmaux_asiodriver.dll",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvmaux_asiodriver64.dll",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvmins_asiodriver.dll",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvmins_asiodriver64.dll",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvm_asiodriver.dll",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvm_asiodriver64.dll",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\VoicemeeterRemote.dll",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\VoicemeeterRemote64.dll"
+  ],
+  "dll_errors": [
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvmaux_asiodriver.dll: [WinError 193] %1 不是有效的 Win32 应用程序。",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvmaux_asiodriver64.dll: function 'VmGetPhysicalAudioDeviceName' not found",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvmins_asiodriver.dll: [WinError 193] %1 不是有效的 Win32 应用程序。",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvmins_asiodriver64.dll: function 'VmGetPhysicalAudioDeviceName' not found",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvm_asiodriver.dll: [WinError 193] %1 不是有效的 Win32 应用程序。",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\vbvm_asiodriver64.dll: function 'VmGetPhysicalAudioDeviceName' not found",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\VoicemeeterRemote.dll: [WinError 193] %1 不是有效的 Win32 应用程序。",
+    "C:\\Program Files (x86)\\VB\\Voicemeeter\\VoicemeeterRemote64.dll: function 'VmGetPhysicalAudioDeviceName' not found"
+  ]
+}

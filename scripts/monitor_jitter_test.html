@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>monitor jitter test</title></head>
+<body style="font:13px/1.6 monospace;background:#111;color:#ddd;padding:12px">
+<pre id="out">running…</pre>
+<script>
+// 试听链路浏览器端测试台（2026-12-15）
+// 目的：在**可控的 Chrome**里复现 WebUI 的播放路径，给出客观数字：
+//   收到的样本/秒、worklet 队列水位(ms)、欠载次数、丢弃样本数、实际上下文采样率。
+// 关键：worklet 代码直接用 WebUI 服务的那一份（测试服务器代理过来），
+//       保证测的就是产品代码，不是另写一套。
+const PORT = (new URLSearchParams(location.search).get("port")) || 13006;
+const REPORT_URL = "/report";
+const WINDOW_S = 60;           // 测多久
+
+let received = 0;
+let t0 = 0;
+let ctx = null;
+const stats = {underruns: 0, dropped: 0, lagMs: 0, queued: 0, ctxRate: 0, ctxState: ""};
+
+function el() { return document.getElementById("out"); }
+function line() {
+  const s = (performance.now() - t0) / 1000;
+  el().textContent =
+    `t=${s.toFixed(1)}s  收到=${received} 样本 (${(received / Math.max(s, 0.001)).toFixed(0)}/秒)  ` +
+    `水位=${stats.lagMs}ms(${stats.queued})  欠载=${stats.underruns}  丢弃=${stats.dropped}  ` +
+    `ctxRate=${stats.ctxRate} state=${stats.ctxState}`;
+}
+
+async function main() {
+  const st = await fetch(`http://127.0.0.1:${PORT}/state`).then(r => r.json());
+  const rate = st.rate || 48000;
+  ctx = new (window.AudioContext || window.webkitAudioContext)({
+    sampleRate: rate, latencyHint: "interactive"});  await ctx.audioWorklet.addModule("/audio-worklet.js");
+  const node = new AudioWorkletNode(ctx, "pcm-player");
+  const gain = ctx.createGain();
+  gain.gain.value = 0.9;
+  node.connect(gain);
+  gain.connect(ctx.destination);
+  node.port.onmessage = (e) => {
+    const d = e.data || {};
+    stats.underruns = d.underruns || 0;
+    stats.dropped = d.dropped || 0;
+    stats.lagMs = d.lagMs;
+    stats.queued = d.queued;
+    stats.ctxRate = d.ctxRate || 0;
+    stats.ctxState = ctx ? ctx.state : "?";
+  };
+  await ctx.resume();
+  node.port.postMessage({reset: true, dataRate: rate});
+  // 和产品页面一致：3 秒后兜底强制开播
+  setTimeout(() => { try { node.port.postMessage({forceStart: true}); } catch (e) {} }, 3000);
+  t0 = performance.now();
+  const resp = await fetch(`http://127.0.0.1:${PORT}/pcm`);
+  const reader = resp.body.getReader();
+  while (true) {
+    const {done, value} = await reader.read();
+    if (done) break;
+    const n = value.byteLength >> 1;
+    const buf = new Int16Array(n);
+    for (let i = 0; i < n; i++) buf[i] = value[2 * i] | (value[2 * i + 1] << 8);
+    received += n;
+    node.port.postMessage(buf, [buf.buffer]);
+  }
+}
+
+main().catch(e => { el().textContent += "\nERR " + e; });
+
+const hist = [];
+setInterval(() => {
+  if (!t0) return;
+  const s = (performance.now() - t0) / 1000;
+  hist.push({t: +s.toFixed(2), u: stats.underruns, lag: stats.lagMs, q: stats.queued,
+             r: Math.round(received / Math.max(s, 0.001))});
+  if (hist.length > 400) hist.shift();
+}, 200);
+
+setInterval(async () => {
+  const s = (performance.now() - t0) / 1000;
+  line();
+  try {
+    await fetch(REPORT_URL, {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({
+        t: s, received: received,
+        rate: received / Math.max(s, 0.001),
+        underruns: stats.underruns, dropped: stats.dropped,
+        lagMs: stats.lagMs, queued: stats.queued,
+        ctxRate: stats.ctxRate, ctxState: ctx ? ctx.state : "?",
+        hist: hist.slice(),
+      }),
+    });
+  } catch (e) { /* 测试服务器还没起来 */ }
+}, 2000);
+</script>
+</body>
+</html>

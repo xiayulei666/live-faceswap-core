@@ -1,0 +1,197 @@
+[ControlType.Window] name=QQ auto= cls=Chrome_WidgetWin_1
+  [ControlType.Pane] name=QQ auto= cls=RootView
+                [ControlType.Document] name= auto=RootWebArea cls=
+                      [ControlType.Pane] name=窗口控制区域 auto= cls=window-control-area
+                        [ControlType.Button] name=迷你窗 Ctrl + Alt + E auto= cls=mini-fishing-entry
+                        [ControlType.Button] name=切换为经典模式 auto= cls=narrow-toggler
+                        [ControlType.Button] name=最小化 auto= cls=window-control-area__btn miniMize
+                        [ControlType.Button] name=最大化 auto= cls=window-control-area__btn
+                        [ControlType.Button] name=关闭 auto= cls=window-control-area__btn close
+                      [ControlType.Button] name=一棵大树的头像 auto= cls=avatar user-avatar user-avatar--clip
+                      [ControlType.Button] name=在线状态 auto= cls=icon icon-reclusion avatar__status
+                        [ControlType.Text] name=一棵大树 auto= cls=
+                      [ControlType.Button] name=个性签名:flyingXYL,点击编辑 auto= cls=profile_signature text-ellipsis editable
+                      [ControlType.Button] name=天气:阴,点击查看详情 auto= cls=weather-widget user-profile-card__weather q-theme-tokens-light
+                          [ControlType.Button] name=消息 auto= cls=nav-item
+                          [ControlType.Button] name=联系人 auto= cls=nav-item
+                          [ControlType.Button] name=空间 auto= cls=nav-item-activator
+                          [ControlType.Button] name=频道 2条未读 auto= cls=nav-item
+                          [ControlType.Button] name=游戏 auto= cls=nav-item-activator
+                          [ControlType.Button] name=小程序 auto= cls=nav-item-activator
+                          [ControlType.Button] name=腾讯文档 auto= cls=nav-item-activator
+                          [ControlType.Button] name=QQ游戏 auto= cls=nav-item-activator
+                          [ControlType.Button] name=会员专区 auto= cls=nav-item-activator
+                          [ControlType.Button] name=更多 auto= cls=nav-item nav-item-more
+                          [ControlType.Button] name=邮箱 auto= cls=item-mail func-menu__item
+                              [ControlType.Button] name=邮箱 auto= cls=icon-item
+                          [ControlType.Button] name=我的手机 auto= cls=handoff-item func-menu__item
+                            [ControlType.Button] name=我的手机 auto= cls=icon-item handoff-icon
+                          [ControlType.Button] name=更多 auto= cls=func-menu-more-component func-menu__item
+                              [ControlType.Button] name=更多 auto= cls=icon-item sidebar-icon
+                      [ControlType.Edit] name=搜索 auto= cls=
+                    [ControlType.Button] name=更多 auto= cls=contact-adder-btn top-bar__adder
+                    [ControlType.Pane] name=会话列表 auto= cls=q-scroll-view scroll-view--memory scroll-view--show-scrollbar recent-contact-list recent-contact-default-theme-list
+                          [ControlType.Text] name=archer摆烂群 auto= cls=
+                          [ControlType.Text] name=16:24 auto= cls=
+                          [ControlType.Text] name=钟哎！笑： auto= cls=
+                          [ControlType.Text] name=前面骂不过他 auto= cls=
+                          [ControlType.Group] name=336条未读 auto= cls=
+                            [ControlType.Text] name=99+ auto= cls=
+                          [ControlType.Text] name=雷雨 auto= cls=
+                          [ControlType.Text] name=16:18 auto= cls=
+                          [ControlType.Text] name=[视频通话] 通话时长 02:07 auto= cls=
+                          [ControlType.Text] name=五术交流群（嫦魂府）（紫微斗数）（八字）（奇门） auto= cls=
+                          [ControlType.Text] name=16:15 auto= cls=
+                          [ControlType.Text] name=代码仙师： auto= cls=
+                          [ControlType.Text] name=@浩瀚大海 auto= cls=
+                          [ControlType.Text] name=第一一八签 （万事顺意） 签诗：月已明，花再发，事悠悠，无不合。 解签：得此签者，所问诸事均处於最佳状态，事事称心如意。 官方交流群:592129909，欢迎各界朋友进群交流 auto= cls=
+                          [ControlType.Group] name=1140条未读 auto= cls=
+                            [ControlType.Text] name=99+ auto= cls=
+                          [ControlType.Text] name=不问凡尘-官方游戏31群 auto= cls=
+                          [ControlType.Text] name=16:11 auto= cls=
+                          [ControlType.Text] name=满江红： auto= cls=
+                          [ControlType.Text] name=恐怖如斯 auto= cls=
+                          [ControlType.Group] name=42条未读 auto= cls=
+                            [ControlType.Text] name=43 auto= cls=
+                          [ControlType.Text] name=夏锆の交流群 auto= cls=
+                          [ControlType.Text] name=15:27 auto= cls=
+                          [ControlType.Text] name=[ auto= cls=
+                          [ControlType.Text] name=@全体成员 auto= cls=
+                          [ControlType.Text] name=] auto= cls=
+                          [ControlType.Text] name=鱼鱼： auto= cls=
+                          [ControlType.Text] name=发个妈字就给我测版本 也太省事了吧 auto= cls=
+                          [ControlType.Group] name=398条未读 auto= cls=
+                            [ControlType.Text] name=99+ auto= cls=
+                          [ControlType.Text] name=开心贵州深圳老乡群 auto= cls=
+                          [ControlType.Text] name=11:21 auto= cls=
+                          [ControlType.Text] name=请注意聊天安全，警惕借款、垫付、买卡等紧急请求，不轻易转账或付款。 auto= cls=
+                          [ControlType.Text] name=立即核实> auto= cls=
+                          [ControlType.Group] name=18条未读 auto= cls=
+                            [ControlType.Text] name=18 auto= cls=
+                          [ControlType.Text] name=群助手 auto= cls=
+                          [ControlType.Text] name=00:15 auto= cls=
+                          [ControlType.Text] name=4个群聊有新消息 auto= cls=
+                          [ControlType.Text] name=VAM骑士团 auto= cls=
+                          [ControlType.Text] name=昨天13:44 auto= cls=
+                          [ControlType.Text] name=兰斯特丶莱恩： auto= cls=
+                          [ControlType.Group] name=表情 auto= cls=face-element
+                          [ControlType.Text] name=欧美的写真，交出、名字和链接！ auto= cls=
+                          [ControlType.Group] name=165条未读 auto= cls=
+                            [ControlType.Text] name=99+ auto= cls=
+                          [ControlType.Text] name=不问凡尘–官方游戏21群 auto= cls=
+                          [ControlType.Text] name=星期四 auto= cls=
+                          [ControlType.Text] name=默： auto= cls=
+                          [ControlType.Group] name=表情 auto= cls=face-element
+                          [ControlType.Group] name=218条未读 auto= cls=
+                            [ControlType.Text] name=99+ auto= cls=
+                          [ControlType.Text] name=KSE社区 auto= cls=
+                          [ControlType.Text] name=12/07 auto= cls=
+                          [ControlType.Text] name=[ auto= cls=
+                          [ControlType.Text] name=有新文件 auto= cls=
+                          [ControlType.Text] name=] auto= cls=
+                          [ControlType.Text] name=小兵（有问题私聊我）： auto= cls=
+                          [ControlType.Text] name=网站已恢复正常浏览，若还跳转到其他页面，先清理浏览器缓存后刷新即可，如还无法正常访问私聊我反馈 auto= cls=
+                          [ControlType.Group] name=4条未读 auto= cls=
+                            [ControlType.Text] name=4 auto= cls=
+                          [ControlType.Text] name=工厂普工交流群 auto= cls=
+                          [ControlType.Text] name=11/22 auto= cls=
+                          [ControlType.Text] name=迷途羔羊： auto= cls=
+                          [ControlType.Text] name=z🈲😰97o🆎🅰d5😅荙给大家分享个刊篇的好东西b💗m6👗😠♈6t♊💌😳c💓💰z94🌀💓d2🅰😵jf😝@兄弟萌快上车！！ߍ领㻍 https://storage.lddzd.com/8506042a-fd42-4a28-9760-faa48252c90c-1 auto= cls=
+                          [ControlType.Group] name=8条未读 auto= cls=
+                            [ControlType.Text] name=8 auto= cls=
+                          [ControlType.Text] name=魅影VIP客服 auto= cls=
+                          [ControlType.Text] name=10/16 auto= cls=
+                          [ControlType.Text] name=好多好多年的VIP了，嗯，你们还有运营吗？ auto= cls=
+                          [ControlType.Text] name=Nana auto= cls=
+                          [ControlType.Text] name=08/26 auto= cls=
+                          [ControlType.Text] name=这边半年都没有更新了，还会更新吗？ auto= cls=
+                          [ControlType.Text] name=AI搅拌手-法定工作日工作 auto= cls=
+                          [ControlType.Text] name=05/29 auto= cls=
+                          [ControlType.Text] name=嗯，问一下，你是一个人还是一个公司团队？你挺厉害的 auto= cls=
+                          [ControlType.Group] name=表情 auto= cls=face-element
+                          [ControlType.Text] name=深圳普工临时工 auto= cls=
+                          [ControlType.Text] name=04/16 auto= cls=
+                          [ControlType.Text] name=【为梦奔跑】： auto= cls=
+                          [ControlType.Text] name=[QQ小程序]清明踏春，万物复苏，邀君共赴田园之约。 auto= cls=
+                          [ControlType.Group] name=免打扰 auto= cls=q-svg-icon q-icon no-disturb-icon
+                          [ControlType.Text] name=v资源更新 auto= cls=
+                          [ControlType.Text] name=04/15 auto= cls=
+                          [ControlType.Text] name=Nana： auto= cls=
+                          [ControlType.Text] name=2026年03月第2周服装周下载地址.txt auto= cls=
+                    [ControlType.Button] name=雷雨 auto= cls=chat-header__contact-name
+                    [ControlType.Button] name=在线状态 在线 auto= cls=
+                    [ControlType.ToolBar] name=更多 auto= cls=func-bar-native func-bar-top
+                      [ControlType.Button] name=语音通话 auto= cls=icon-item
+                      [ControlType.Button] name=视频通话 auto= cls=icon-item
+                      [ControlType.Button] name=屏幕共享 auto= cls=icon-item
+                      [ControlType.Button] name=远程协助 auto=id-func-bar-remote_control cls=bar-icon normal enable
+                      [ControlType.Button] name=发起群聊 auto= cls=icon-item
+                      [ControlType.Button] name=更多 auto= cls=icon-item
+                      [ControlType.Pane] name=消息列表 auto= cls=ml-area v-list-area list-wrap chat-msg-area__vlist
+                        [ControlType.Group] name= auto=ml-root cls=q-scroll-view scroll-view--hide-scrollbar ml-container ml-root container
+                              [ControlType.Text] name=星期一 10:09 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 00:44 auto= cls=
+                              [ControlType.Text] name=星期一 10:48 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 38:13 auto= cls=
+                              [ControlType.Text] name=星期一 11:19 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 16:38 auto= cls=
+                              [ControlType.Text] name=星期一 11:29 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 08:39 auto= cls=
+                              [ControlType.Text] name=星期一 11:39 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 01:00 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 00:25 auto= cls=
+                              [ControlType.Text] name=星期一 11:46 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 01:28 auto= cls=
+                              [ControlType.Text] name=星期一 12:16 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 20:43 auto= cls=
+                              [ControlType.Text] name=昨天 20:35 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 04:48 auto= cls=
+                              [ControlType.Text] name=01:49 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=对方已拒绝 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 01:41 auto= cls=
+                              [ControlType.Text] name=08:12 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 19:35 auto= cls=
+                              [ControlType.Text] name=08:18 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 05:53 auto= cls=
+                              [ControlType.Text] name=09:08 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=对方未接听 auto= cls=
+                              [ControlType.Text] name=09:18 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 02:49 auto= cls=
+                              [ControlType.Text] name=16:15 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 16:58 auto= cls=
+                              [ControlType.Group] name=一棵大树 auto= cls=avatar-span
+                                [ControlType.Text] name=通话时长 02:07 auto= cls=
+                    [ControlType.ToolBar] name=会话 auto= cls=chat-func-bar
+                      [ControlType.Group] name= auto=id-func-bar-expression cls=bar-icon normal enable
+                        [ControlType.Button] name=表情 auto= cls=icon-item
+                      [ControlType.Button] name=截图 auto= cls=icon-item
+                      [ControlType.Button] name=截图弹出菜单 auto= cls=arrow
+                      [ControlType.Button] name=文件 auto= cls=icon-item
+                      [ControlType.Button] name=文件弹出菜单 auto= cls=arrow
+                      [ControlType.Button] name=图片 auto= cls=icon-item
+                      [ControlType.Button] name=窗口抖动 auto= cls=icon-item
+                      [ControlType.Button] name=红包 auto= cls=icon-item
+                      [ControlType.Button] name=语音消息 auto= cls=icon-item
+                      [ControlType.Group] name= auto=id-func-bar-audio-to-text cls=bar-icon normal enable
+                        [ControlType.Button] name=语音输入文字 auto= cls=icon-item
+                      [ControlType.Button] name=聊天记录 auto= cls=icon-item
+                      [ControlType.Group] name=雷雨 auto= cls=ProseMirror is-empty ExEditor-qq-msg-editor
+                        [ControlType.Text] name=
+ auto= cls=ProseMirror-trailingBreak
+                        [ControlType.Button] name=发送 auto= cls=send-msg

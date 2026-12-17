@@ -1,0 +1,1016 @@
+{
+  "default": [
+    1,
+    17
+  ],
+  "devices": [
+    {
+      "idx": 0,
+      "name": "Microsoft 声音映射器 - Input",
+      "api": "MME",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 1,
+      "name": "耳机 (EDIFIER W820NB 双金标版)",
+      "api": "MME",
+      "in": 1,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 2,
+      "name": "您听到的声音 (Sound Blaster X-Fi Surr",
+      "api": "MME",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 3,
+      "name": "Voicemeeter Out A3 (VB-Audio Vo",
+      "api": "MME",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 4,
+      "name": "麦克风 (Virtual Desktop Audio)",
+      "api": "MME",
+      "in": 1,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 5,
+      "name": "Voicemeeter Out B2 (VB-Audio Vo",
+      "api": "MME",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 6,
+      "name": "Voicemeeter Out A2 (VB-Audio Vo",
+      "api": "MME",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 7,
+      "name": "Voicemeeter Out A5 (VB-Audio Vo",
+      "api": "MME",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 8,
+      "name": "Voicemeeter Out B1 (VB-Audio Vo",
+      "api": "MME",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 9,
+      "name": "麦克风 (PicoStreamingMicrophone)",
+      "api": "MME",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 10,
+      "name": "Voicemeeter Out A4 (VB-Audio Vo",
+      "api": "MME",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 11,
+      "name": "麦克风阵列 (Pico Streaming Speaker)",
+      "api": "MME",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 12,
+      "name": "Voicemeeter Out B3 (VB-Audio Vo",
+      "api": "MME",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 13,
+      "name": "麦克风 (Web Camera)",
+      "api": "MME",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 14,
+      "name": "Voicemeeter Out A1 (VB-Audio Vo",
+      "api": "MME",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 15,
+      "name": "线性输入/麦克风输入 (Sound Blaster X-Fi ",
+      "api": "MME",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 16,
+      "name": "Microsoft 声音映射器 - Output",
+      "api": "MME",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 17,
+      "name": "扬声器 (EDIFIER W820NB 双金标版)",
+      "api": "MME",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 18,
+      "name": "Voicemeeter AUX Input (VB-Audio",
+      "api": "MME",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 19,
+      "name": "数字音频(S/PDIF) (High Definition A",
+      "api": "MME",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 20,
+      "name": "扬声器 (Pico Streaming Speaker)",
+      "api": "MME",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 21,
+      "name": "Voicemeeter In 5 (VB-Audio Voic",
+      "api": "MME",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 22,
+      "name": "Voicemeeter VAIO3 Input (VB-Aud",
+      "api": "MME",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 23,
+      "name": "Voicemeeter Input (VB-Audio Voi",
+      "api": "MME",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 24,
+      "name": "Voicemeeter In 2 (VB-Audio Voic",
+      "api": "MME",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 25,
+      "name": "SPDIF 输出 (Sound Blaster X-Fi Su",
+      "api": "MME",
+      "in": 0,
+      "out": 6,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 26,
+      "name": "Voicemeeter In 4 (VB-Audio Voic",
+      "api": "MME",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 27,
+      "name": "VX2781-2K-PRO (NVIDIA High Defi",
+      "api": "MME",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 28,
+      "name": "Voicemeeter In 3 (VB-Audio Voic",
+      "api": "MME",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 29,
+      "name": "音箱 (Sound Blaster X-Fi Surround",
+      "api": "MME",
+      "in": 0,
+      "out": 6,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 30,
+      "name": "Voicemeeter In 1 (VB-Audio Voic",
+      "api": "MME",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 31,
+      "name": "主声音捕获驱动程序",
+      "api": "Windows DirectSound",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 32,
+      "name": "耳机 (EDIFIER W820NB 双金标版)",
+      "api": "Windows DirectSound",
+      "in": 1,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 33,
+      "name": "您听到的声音 (Sound Blaster X-Fi Surround 5.1 Pro)",
+      "api": "Windows DirectSound",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 34,
+      "name": "Voicemeeter Out A3 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 35,
+      "name": "麦克风 (Virtual Desktop Audio)",
+      "api": "Windows DirectSound",
+      "in": 1,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 36,
+      "name": "Voicemeeter Out B2 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 37,
+      "name": "Voicemeeter Out A2 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 38,
+      "name": "Voicemeeter Out A5 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 39,
+      "name": "Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 40,
+      "name": "麦克风 (PicoStreamingMicrophone)",
+      "api": "Windows DirectSound",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 41,
+      "name": "Voicemeeter Out A4 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 42,
+      "name": "麦克风阵列 (Pico Streaming Speaker)",
+      "api": "Windows DirectSound",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 43,
+      "name": "Voicemeeter Out B3 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 44,
+      "name": "麦克风 (Web Camera)",
+      "api": "Windows DirectSound",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 45,
+      "name": "Voicemeeter Out A1 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 46,
+      "name": "线性输入/麦克风输入 (Sound Blaster X-Fi Surround 5.1 Pro)",
+      "api": "Windows DirectSound",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 47,
+      "name": "主声音驱动程序",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 48,
+      "name": "扬声器 (EDIFIER W820NB 双金标版)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 49,
+      "name": "Voicemeeter AUX Input (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 50,
+      "name": "数字音频(S/PDIF) (High Definition Audio Device)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 51,
+      "name": "扬声器 (Pico Streaming Speaker)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 52,
+      "name": "Voicemeeter In 5 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 53,
+      "name": "Voicemeeter VAIO3 Input (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 54,
+      "name": "Voicemeeter Input (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 55,
+      "name": "Voicemeeter In 2 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 56,
+      "name": "SPDIF 输出 (Sound Blaster X-Fi Surround 5.1 Pro)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 6,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 57,
+      "name": "Voicemeeter In 4 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 58,
+      "name": "VX2781-2K-PRO (NVIDIA High Definition Audio)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 59,
+      "name": "Voicemeeter In 3 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 60,
+      "name": "音箱 (Sound Blaster X-Fi Surround 5.1 Pro)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 6,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 61,
+      "name": "Voicemeeter In 1 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows DirectSound",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 62,
+      "name": "Voicemeeter AUX Input (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 63,
+      "name": "数字音频(S/PDIF) (High Definition Audio Device)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 96000.0
+    },
+    {
+      "idx": 64,
+      "name": "扬声器 (Pico Streaming Speaker)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 65,
+      "name": "Voicemeeter In 5 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 66,
+      "name": "Voicemeeter VAIO3 Input (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 67,
+      "name": "Voicemeeter Input (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 68,
+      "name": "Voicemeeter In 2 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 69,
+      "name": "SPDIF 输出 (Sound Blaster X-Fi Surround 5.1 Pro)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 96000.0
+    },
+    {
+      "idx": 70,
+      "name": "Voicemeeter In 4 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 71,
+      "name": "VX2781-2K-PRO (NVIDIA High Definition Audio)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 72,
+      "name": "Voicemeeter In 3 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 73,
+      "name": "音箱 (Sound Blaster X-Fi Surround 5.1 Pro)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 96000.0
+    },
+    {
+      "idx": 74,
+      "name": "Voicemeeter In 1 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 75,
+      "name": "扬声器 (EDIFIER W820NB 双金标版)",
+      "api": "Windows WASAPI",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 76,
+      "name": "您听到的声音 (Sound Blaster X-Fi Surround 5.1 Pro)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 77,
+      "name": "Voicemeeter Out A3 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 78,
+      "name": "耳机 (EDIFIER W820NB 双金标版)",
+      "api": "Windows WASAPI",
+      "in": 1,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 79,
+      "name": "麦克风 (Virtual Desktop Audio)",
+      "api": "Windows WASAPI",
+      "in": 1,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 80,
+      "name": "Voicemeeter Out B2 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 81,
+      "name": "Voicemeeter Out A2 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 82,
+      "name": "Voicemeeter Out A5 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 83,
+      "name": "Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 84,
+      "name": "麦克风 (PicoStreamingMicrophone)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 85,
+      "name": "Voicemeeter Out A4 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 86,
+      "name": "麦克风阵列 (Pico Streaming Speaker)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 87,
+      "name": "Voicemeeter Out B3 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 88,
+      "name": "麦克风 (Web Camera)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 89,
+      "name": "Voicemeeter Out A1 (VB-Audio Voicemeeter VAIO)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 90,
+      "name": "线性输入/麦克风输入 (Sound Blaster X-Fi Surround 5.1 Pro)",
+      "api": "Windows WASAPI",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 91,
+      "name": "SPDIF Out (HD Audio SPDIF out)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 92,
+      "name": "Output (Voicemeeter Point 2)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 93,
+      "name": "Input (Voicemeeter Point 2)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 94,
+      "name": "Output (Voicemeeter Point 5)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 95,
+      "name": "Input (Voicemeeter Point 5)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 96,
+      "name": "Output (Voicemeeter Point 8)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 97,
+      "name": "Input (Voicemeeter Point 8)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 98,
+      "name": "Voicemeeter Out 2 (Voicemeeter Point 2)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 99,
+      "name": "Voicemeeter Out 5 (Voicemeeter Point 5)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 100,
+      "name": "Voicemeeter Out 8 (Voicemeeter Point 8)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 101,
+      "name": "Output (Voicemeeter Point 3)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 102,
+      "name": "Input (Voicemeeter Point 3)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 103,
+      "name": "Output (Voicemeeter Point 6)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 104,
+      "name": "Input (Voicemeeter Point 6)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 105,
+      "name": "Voicemeeter Out 3 (Voicemeeter Point 3)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 106,
+      "name": "Voicemeeter Out 6 (Voicemeeter Point 6)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 107,
+      "name": "Output (Voicemeeter Point 1)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 108,
+      "name": "Input (Voicemeeter Point 1)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 109,
+      "name": "Output (Voicemeeter Point 4)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 110,
+      "name": "Input (Voicemeeter Point 4)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 111,
+      "name": "Output (Voicemeeter Point 7)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 112,
+      "name": "Input (Voicemeeter Point 7)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 113,
+      "name": "Voicemeeter Out 1 (Voicemeeter Point 1)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 114,
+      "name": "Voicemeeter Out 4 (Voicemeeter Point 4)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 115,
+      "name": "Voicemeeter Out 7 (Voicemeeter Point 7)",
+      "api": "Windows WDM-KS",
+      "in": 8,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 116,
+      "name": "Microphone Array ()",
+      "api": "Windows WDM-KS",
+      "in": 2,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 117,
+      "name": "Speakers ()",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 2,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 118,
+      "name": "麦克风 (VDVAD Wave)",
+      "api": "Windows WDM-KS",
+      "in": 1,
+      "out": 0,
+      "default_rate": 48000.0
+    },
+    {
+      "idx": 119,
+      "name": "Speakers (VDVAD Wave)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 8,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 120,
+      "name": "Output (NVIDIA High Definition Audio)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 121,
+      "name": "麦克风 ()",
+      "api": "Windows WDM-KS",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 122,
+      "name": "Output ()",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 123,
+      "name": "耳机 (EDIFIER W820NB 双金标版)",
+      "api": "Windows WDM-KS",
+      "in": 1,
+      "out": 0,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 124,
+      "name": "扬声器 (EDIFIER W820NB 双金标版)",
+      "api": "Windows WDM-KS",
+      "in": 0,
+      "out": 2,
+      "default_rate": 44100.0
+    },
+    {
+      "idx": 125,
+      "name": "麦克风 (Web Camera)",
+      "api": "Windows WDM-KS",
+      "in": 2,
+      "out": 0,
+      "default_rate": 44100.0
+    }
+  ]
+}

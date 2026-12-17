@@ -1,0 +1,20 @@
+{
+  "input": "camera:0",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_dsc4785.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 506,
+  "elapsed_sec": 49.14,
+  "fps": 10.3,
+  "avg_frame_ms": 85.29,
+  "p95_frame_ms": 94.75,
+  "avg_write_ms": 3.62,
+  "avg_preview_ms": 7.57,
+  "unaccounted_ms": 0.64,
+  "face_hit_rate": 1.0,
+  "faces_detected_total": 506,
+  "output": "C:\\AI\\live-faceswap\\outputs\\live_fifth.mp4",
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

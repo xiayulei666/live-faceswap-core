@@ -1,0 +1,28 @@
+{
+  "input": "image:assets\\target_portrait.jpg",
+  "source": "assets\\ui_new_face.png",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 1,
+  "elapsed_sec": 0.4,
+  "fps": 2.51,
+  "avg_frame_ms": 375.86,
+  "p95_frame_ms": 375.86,
+  "avg_write_ms": 4.03,
+  "avg_preview_ms": null,
+  "unaccounted_ms": 18.4,
+  "face_hit_rate": 1.0,
+  "faces_detected_total": 1,
+  "region_parser": {
+    "enabled": true,
+    "cache_enabled": true,
+    "cache_hits": 0,
+    "cache_miss": 1,
+    "parse_ms_avg": 8.2
+  },
+  "output": "C:\\AI\\live-faceswap\\outputs\\ui_new_face_test.mp4",
+  "mjpeg": null,
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

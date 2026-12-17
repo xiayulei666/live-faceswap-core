@@ -1,0 +1,28 @@
+{
+  "input": "video:outputs\\live_sixth.mp4",
+  "source": "assets\\source_face_front.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 60,
+  "elapsed_sec": 5.11,
+  "fps": 11.74,
+  "avg_frame_ms": 81.64,
+  "p95_frame_ms": 90.85,
+  "avg_write_ms": 3.02,
+  "avg_preview_ms": null,
+  "unaccounted_ms": 0.52,
+  "face_hit_rate": 1.0,
+  "faces_detected_total": 60,
+  "region_parser": {
+    "enabled": true,
+    "cache_enabled": true,
+    "cache_hits": 52,
+    "cache_miss": 8,
+    "parse_ms_avg": 7.55
+  },
+  "output": "C:\\AI\\live-faceswap\\outputs\\bench_hyperswap.mp4",
+  "mjpeg": null,
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

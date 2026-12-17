@@ -1,0 +1,20 @@
+{
+  "input": "camera:0",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_front.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 1971,
+  "elapsed_sec": 187.86,
+  "fps": 10.49,
+  "avg_frame_ms": 83.29,
+  "p95_frame_ms": 94.48,
+  "avg_write_ms": 3.58,
+  "avg_preview_ms": 8.26,
+  "unaccounted_ms": 0.18,
+  "face_hit_rate": 0.9944,
+  "faces_detected_total": 1960,
+  "output": "C:\\AI\\live-faceswap\\outputs\\live_sixth.mp4",
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

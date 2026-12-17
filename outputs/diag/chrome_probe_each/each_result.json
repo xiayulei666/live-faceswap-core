@@ -1,0 +1,94 @@
+{
+  "devices": [
+    {
+      "label": "Web Camera (1bca:0752)",
+      "deviceId": "ca536d866d081ddc37a65f3914d87e30efa627a4ff707e7f65cd4577ee798287"
+    },
+    {
+      "label": "OBS Virtual Camera (Windows 虚拟摄像头)",
+      "deviceId": "1c80551454354065310c9c7a118bbbf4db43f1f78dc2ed93c7a85fa1e843a938"
+    },
+    {
+      "label": "YY开播 (Windows 虚拟摄像头)",
+      "deviceId": "b668a8266d4df2c440f302e1e52b403c95c1e42db14efa4c8147d1d807819713"
+    },
+    {
+      "label": "YY开播plus (Windows 虚拟摄像头)",
+      "deviceId": "7da89b6952857a21d7275c3753af7c6aff01017b18a8663f0d8127b5a324011f"
+    },
+    {
+      "label": "YY开播plus",
+      "deviceId": "8c4f7a97bcae51fb8b96be90fb800431553820e2a84ee15e9acaf29203f75945"
+    },
+    {
+      "label": "YY开播",
+      "deviceId": "7d078f208e15625e30c70269d8a363d5586c8526c28f12e85cdb3b0b9611447d"
+    },
+    {
+      "label": "OBS Virtual Camera",
+      "deviceId": "1a6c99eaae8012f753235879a1d0193688d9517cfc0213a305f9a4dba4104684"
+    }
+  ],
+  "tried": [
+    {
+      "label": "Web Camera (1bca:0752)",
+      "deviceId": "ca536d866d081ddc37a65f3914d87e30efa627a4ff707e7f65cd4577ee798287",
+      "ok": false,
+      "error": "NotReadableError Device in use"
+    },
+    {
+      "label": "OBS Virtual Camera (Windows 虚拟摄像头)",
+      "deviceId": "1c80551454354065310c9c7a118bbbf4db43f1f78dc2ed93c7a85fa1e843a938",
+      "ok": true,
+      "settings": {
+        "w": 1280,
+        "h": 720,
+        "frameRate": 30
+      },
+      "pixels": {
+        "mean": 101.7,
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "label": "YY开播 (Windows 虚拟摄像头)",
+      "deviceId": "b668a8266d4df2c440f302e1e52b403c95c1e42db14efa4c8147d1d807819713",
+      "ok": false,
+      "error": "NotReadableError Could not start video source"
+    },
+    {
+      "label": "YY开播plus (Windows 虚拟摄像头)",
+      "deviceId": "7da89b6952857a21d7275c3753af7c6aff01017b18a8663f0d8127b5a324011f",
+      "ok": false,
+      "error": "NotReadableError Could not start video source"
+    },
+    {
+      "label": "YY开播plus",
+      "deviceId": "8c4f7a97bcae51fb8b96be90fb800431553820e2a84ee15e9acaf29203f75945",
+      "ok": false,
+      "error": "NotReadableError Could not start video source"
+    },
+    {
+      "label": "YY开播",
+      "deviceId": "7d078f208e15625e30c70269d8a363d5586c8526c28f12e85cdb3b0b9611447d",
+      "ok": false,
+      "error": "NotReadableError Could not start video source"
+    },
+    {
+      "label": "OBS Virtual Camera",
+      "deviceId": "1a6c99eaae8012f753235879a1d0193688d9517cfc0213a305f9a4dba4104684",
+      "ok": true,
+      "settings": {
+        "w": 1280,
+        "h": 720,
+        "frameRate": 30.000030517578125
+      },
+      "pixels": {
+        "mean": 101.1,
+        "min": 0,
+        "max": 255
+      }
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "off": {
+    "status": {
+      "blocks": 155,
+      "late": 5,
+      "underrun": 0,
+      "limited": 4,
+      "started_at": 1797328991.3652272,
+      "avg_proc_ms": 84.67692136764526,
+      "max_proc_ms": 2715.352773666382,
+      "running": true,
+      "state": "running",
+      "error": "",
+      "cfg": {
+        "model": "Xuejie",
+        "pitch": 12,
+        "input": "麦克风 (Web Camera)",
+        "output": "Voicemeeter Input",
+        "api": 0,
+        "input_api": -1,
+        "output_api": 0,
+        "block_ms": 200,
+        "ctx": 0.1,
+        "index_rate": 0.75,
+        "gain": 3.0,
+        "out_channels": 0,
+        "out_rate": 0,
+        "noise_gate_dbfs": -99.0,
+        "output2": "",
+        "output2_api": -1
+      },
+      "noise_gate_dbfs": -99.0,
+      "in_db": -38.57221291780678,
+      "gated": 0,
+      "devices": {
+        "input": {
+          "index": 13,
+          "name": "麦克风 (Web Camera)",
+          "api": 0,
+          "sr": 44100
+        },
+        "output": {
+          "index": 23,
+          "name": "Voicemeeter Input (VB-Audio Voi",
+          "api": 0,
+          "sr": 44100
+        },
+        "model": "Xuejie",
+        "engine_sr": 40000,
+        "reloaded": true,
+        "load_ms": 6889.1
+      },
+      "model_loaded": "Xuejie",
+      "uptime": 32.13270425796509
+    },
+    "b1": {
+      "rms": 0.028428,
+      "peak": 0.645508,
+      "dbfs": -30.9,
+      "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\gate_off.wav"
+    }
+  },
+  "gated": {
+    "gate": -32.6,
+    "status": {
+      "blocks": 206,
+      "late": 5,
+      "underrun": 0,
+      "limited": 5,
+      "started_at": 1797328991.3652272,
+      "avg_proc_ms": 2.899503707885742,
+      "max_proc_ms": 2715.352773666382,
+      "running": true,
+      "state": "running",
+      "error": "",
+      "cfg": {
+        "model": "Xuejie",
+        "pitch": 12,
+        "input": "麦克风 (Web Camera)",
+        "output": "Voicemeeter Input",
+        "api": 0,
+        "input_api": -1,
+        "output_api": 0,
+        "block_ms": 200,
+        "ctx": 0.1,
+        "index_rate": 0.75,
+        "gain": 3.0,
+        "out_channels": 0,
+        "out_rate": 0,
+        "noise_gate_dbfs": -99.0,
+        "output2": "",
+        "output2_api": -1
+      },
+      "noise_gate_dbfs": -32.6,
+      "in_db": -37.33159315114601,
+      "gated": 29,
+      "devices": {
+        "input": {
+          "index": 13,
+          "name": "麦克风 (Web Camera)",
+          "api": 0,
+          "sr": 44100
+        },
+        "output": {
+          "index": 23,
+          "name": "Voicemeeter Input (VB-Audio Voi",
+          "api": 0,
+          "sr": 44100
+        },
+        "model": "Xuejie",
+        "engine_sr": 40000,
+        "reloaded": true,
+        "load_ms": 6889.1
+      },
+      "model_loaded": "Xuejie",
+      "uptime": 42.33141279220581
+    },
+    "b1": {
+      "rms": 2.4e-05,
+      "peak": 3.1e-05,
+      "dbfs": -92.5,
+      "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\gate_on.wav"
+    }
+  },
+  "restored": {
+    "b1": {
+      "rms": 0.01376,
+      "peak": 0.439484,
+      "dbfs": -37.2,
+      "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\gate_restored.wav"
+    },
+    "status": {
+      "blocks": 262,
+      "late": 5,
+      "underrun": 0,
+      "limited": 5,
+      "started_at": 1797328991.3652272,
+      "avg_proc_ms": 87.42576837539673,
+      "max_proc_ms": 2715.352773666382,
+      "running": true,
+      "state": "running",
+      "error": "",
+      "cfg": {
+        "model": "Xuejie",
+        "pitch": 12,
+        "input": "麦克风 (Web Camera)",
+        "output": "Voicemeeter Input",
+        "api": 0,
+        "input_api": -1,
+        "output_api": 0,
+        "block_ms": 200,
+        "ctx": 0.1,
+        "index_rate": 0.75,
+        "gain": 3.0,
+        "out_channels": 0,
+        "out_rate": 0,
+        "noise_gate_dbfs": -99.0,
+        "output2": "",
+        "output2_api": -1
+      },
+      "noise_gate_dbfs": -99.0,
+      "in_db": -39.59156109739813,
+      "gated": 49,
+      "devices": {
+        "input": {
+          "index": 13,
+          "name": "麦克风 (Web Camera)",
+          "api": 0,
+          "sr": 44100
+        },
+        "output": {
+          "index": 23,
+          "name": "Voicemeeter Input (VB-Audio Voi",
+          "api": 0,
+          "sr": 44100
+        },
+        "model": "Xuejie",
+        "engine_sr": 40000,
+        "reloaded": true,
+        "load_ms": 6889.1
+      },
+      "model_loaded": "Xuejie",
+      "uptime": 53.67577290534973
+    }
+  },
+  "结论": "门限真的起作用：开着时 B1 音量 0.0284 → 关掉后 0.0000（恢复后 0.0138）"
+}

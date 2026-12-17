@@ -1,0 +1,14 @@
+{
+  "output": "Voicemeeter Input (VB-Audio Voi",
+  "profile": "fast",
+  "input": "",
+  "voice": "女-乐观开朗甜美",
+  "mode": "model",
+  "dsp": {
+    "target_f0": 216.0,
+    "ref_f0": 132.0,
+    "semitones": 8.525920593660182,
+    "formant": "keep",
+    "tone": "none"
+  }
+}

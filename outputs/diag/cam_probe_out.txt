@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>cam probe</title></head>
+<body>
+<pre id="out">running...</pre>
+<script>
+async function main() {
+  const log = [];
+  const push = (s) => { log.push(s); document.getElementById('out').textContent = log.join('\n'); };
+  try {
+    const devs = await navigator.mediaDevices.enumerateDevices();
+    push('=== enumerateDevices ===');
+    devs.forEach(d => push(`${d.kind}\t${d.label}\t${d.deviceId}`));
+  } catch (e) { push('enumerate error: ' + e); }
+  try {
+    const s = await navigator.mediaDevices.getUserMedia({ video: true });
+    push('=== getUserMedia(video) OK ===');
+    const t = s.getVideoTracks()[0];
+    const st = t.getSettings();
+    push('track label: ' + t.label);
+    push('settings: ' + JSON.stringify(st));
+    // 再读一帧，看像素是不是黑的
+    const v = document.createElement('video');
+    v.srcObject = s; v.muted = true; v.play();
+    await new Promise(r => setTimeout(r, 1200));
+    const c = document.createElement('canvas');
+    c.width = 320; c.height = 180;
+    const cx = c.getContext('2d');
+    cx.drawImage(v, 0, 0, 320, 180);
+    const d = cx.getImageData(0, 0, 320, 180).data;
+    let sum = 0, min = 255, max = 0;
+    for (let i = 0; i < d.length; i += 4) {
+      const g = (d[i] + d[i+1] + d[i+2]) / 3;
+      sum += g; if (g < min) min = g; if (g > max) max = g;
+    }
+    const n = d.length / 4;
+    push(`pixels: mean=${(sum/n).toFixed(1)} min=${min} max=${max}`);
+    document.title = 'DONE ' + t.label + ' mean=' + (sum/n).toFixed(1);
+  } catch (e) {
+    push('=== getUserMedia FAILED: ' + e.name + ' ' + e.message);
+    document.title = 'DONE failed';
+  }
+}
+main();
+</script>
+
+
+</body></html>

@@ -1,0 +1,39 @@
+{
+  "input": "video:C:\\AI\\live-faceswap\\outputs\\ab_walk_input_rotate.mp4",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_front.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 90,
+  "elapsed_sec": 11.26,
+  "fps": 7.99,
+  "avg_frame_ms": 120.52,
+  "p95_frame_ms": 138.23,
+  "avg_write_ms": 4.11,
+  "avg_preview_ms": null,
+  "unaccounted_ms": 0.5,
+  "face_hit_rate": 1.0,
+  "faces_detected_total": 90,
+  "swap_enabled": true,
+  "passthrough": false,
+  "region_parser": {
+    "enabled": true,
+    "cache_enabled": false,
+    "cache_hits": 0,
+    "cache_miss": 0,
+    "parse_ms_avg": 13.97
+  },
+  "output": "C:\\AI\\live-faceswap\\outputs\\ab_walk_nocache_rotate.mp4",
+  "mjpeg": null,
+  "fine_timing": {
+    "detect_ms": 4.57,
+    "enhance_ms": 30.83,
+    "enhance_paste_ms": 9.74,
+    "enhance_tone_ms": 4.25,
+    "parse_ms": 36.74,
+    "swap_model_ms": 17.51,
+    "tone_ms": 0.96
+  },
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

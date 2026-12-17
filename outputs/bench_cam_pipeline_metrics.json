@@ -1,0 +1,39 @@
+{
+  "input": "camera:0",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_front.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 120,
+  "elapsed_sec": 13.29,
+  "fps": 9.03,
+  "avg_frame_ms": 104.34,
+  "p95_frame_ms": 109.95,
+  "avg_write_ms": 3.41,
+  "avg_preview_ms": null,
+  "unaccounted_ms": 3.0,
+  "face_hit_rate": 1.0,
+  "faces_detected_total": 120,
+  "swap_enabled": true,
+  "passthrough": false,
+  "region_parser": {
+    "enabled": true,
+    "cache_enabled": false,
+    "cache_hits": 0,
+    "cache_miss": 0,
+    "parse_ms_avg": 9.27
+  },
+  "output": "C:\\AI\\live-faceswap\\outputs\\bench_cam_pipeline.mp4",
+  "mjpeg": null,
+  "fine_timing": {
+    "detect_ms": 3.77,
+    "enhance_ms": 32.21,
+    "enhance_paste_ms": 5.52,
+    "enhance_tone_ms": 3.58,
+    "parse_ms": 28.04,
+    "swap_model_ms": 13.17,
+    "tone_ms": 0.76
+  },
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

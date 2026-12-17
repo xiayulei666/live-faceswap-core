@@ -1,0 +1,62 @@
+[
+  {
+    "name": "A 当前配置(CUDA增强+解析+缓存)",
+    "fps": 10.2,
+    "frame_ms": 91.51,
+    "hit": 1.0,
+    "frames": 120,
+    "write_ms": 3.79,
+    "fine": {
+      "detect_ms": 3.95,
+      "enhance_ms": 34.17,
+      "enhance_paste_ms": 7.3,
+      "enhance_tone_ms": 3.81,
+      "parse_ms": 7.89,
+      "swap_model_ms": 14.07,
+      "tone_ms": 0.81
+    },
+    "seg_sum": 72.0,
+    "other_in_frame": 19.51,
+    "wall": 16.7
+  },
+  {
+    "name": "B 加TensorRT增强",
+    "fps": 11.28,
+    "frame_ms": 81.69,
+    "hit": 1.0,
+    "frames": 120,
+    "write_ms": 3.95,
+    "fine": {
+      "detect_ms": 3.94,
+      "enhance_ms": 25.39,
+      "enhance_paste_ms": 5.9,
+      "enhance_tone_ms": 3.82,
+      "parse_ms": 10.47,
+      "swap_model_ms": 13.51,
+      "tone_ms": 0.81
+    },
+    "seg_sum": 63.84,
+    "other_in_frame": 17.85,
+    "wall": 19.5
+  },
+  {
+    "name": "E 关解析缓存(每帧重算)",
+    "fps": 9.03,
+    "frame_ms": 104.34,
+    "hit": 1.0,
+    "frames": 120,
+    "write_ms": 3.41,
+    "fine": {
+      "detect_ms": 3.77,
+      "enhance_ms": 32.21,
+      "enhance_paste_ms": 5.52,
+      "enhance_tone_ms": 3.58,
+      "parse_ms": 28.04,
+      "swap_model_ms": 13.17,
+      "tone_ms": 0.76
+    },
+    "seg_sum": 87.05,
+    "other_in_frame": 17.29,
+    "wall": 18.3
+  }
+]

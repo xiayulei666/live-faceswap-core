@@ -1,0 +1,63 @@
+[
+  {
+    "idx": 0,
+    "label": "Web Camera (1bca:0752)",
+    "deviceId": "7c83644b9f9fa869a2e3794f5cab311e4643d91608f2edc5291cc3bcbf5f8245",
+    "ok": false,
+    "error": "NotReadableError Device in use"
+  },
+  {
+    "idx": 1,
+    "label": "OBS Virtual Camera (Windows 虚拟摄像头)",
+    "deviceId": "ecf1de1ab511b18ba7dc0e9a3eb4f79b65087812004fa741990865fa1573ee82",
+    "ok": true,
+    "settings": {
+      "w": 1280,
+      "h": 720,
+      "frameRate": 30
+    },
+    "mean": 94.48,
+    "std": 62.06
+  },
+  {
+    "idx": 2,
+    "label": "YY开播 (Windows 虚拟摄像头)",
+    "deviceId": "bef8eda4cefdadc9b280f35b514d59ba8178f182c3550a38b22b36364dbf71e6",
+    "ok": false,
+    "error": "NotReadableError Could not start video source"
+  },
+  {
+    "idx": 3,
+    "label": "YY开播plus (Windows 虚拟摄像头)",
+    "deviceId": "5bd433ebd09af3a862ff2c5ff4bcd9df97fbedc677dc1deeb9a0dbf50e7fe0cc",
+    "ok": false,
+    "error": "NotReadableError Could not start video source"
+  },
+  {
+    "idx": 4,
+    "label": "YY开播plus",
+    "deviceId": "99aad990d05a541e31849e95be23f3ab3a78aa842e814a10b08aa74f44ab2af5",
+    "ok": false,
+    "error": "NotReadableError Could not start video source"
+  },
+  {
+    "idx": 5,
+    "label": "YY开播",
+    "deviceId": "588e25946fd5ccd00e771d71baca58c59c983b7f38c1a8baae81b2822f90a02a",
+    "ok": false,
+    "error": "NotReadableError Could not start video source"
+  },
+  {
+    "idx": 6,
+    "label": "OBS Virtual Camera",
+    "deviceId": "2662c7db6c566564bf27dc6385799be99bd4fb82dd824101540103582ea5a3d4",
+    "ok": true,
+    "settings": {
+      "w": 1280,
+      "h": 720,
+      "frameRate": 30.000030517578125
+    },
+    "mean": 94.19,
+    "std": 62.19
+  }
+]

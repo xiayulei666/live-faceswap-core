@@ -1,0 +1,16 @@
+{
+  "input": "camera:0",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_paul.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 8830,
+  "elapsed_sec": 300.34,
+  "fps": 29.4,
+  "avg_frame_ms": 30.64,
+  "p95_frame_ms": 45.97,
+  "faces_detected_total": 4265,
+  "output": "C:\\AI\\live-faceswap\\outputs\\live_preview.mp4",
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况"
+}

@@ -1,0 +1,38 @@
+{
+  "input": "video:C:\\AI\\live-faceswap\\outputs\\cam_paul.mp4",
+  "source": "C:\\AI\\live-faceswap\\assets\\source_face_paul.jpg",
+  "provider": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "frames": 92,
+  "elapsed_sec": 15.22,
+  "fps": 6.04,
+  "avg_frame_ms": 155.04,
+  "p95_frame_ms": 195.94,
+  "avg_write_ms": 4.21,
+  "avg_preview_ms": null,
+  "unaccounted_ms": 6.21,
+  "face_hit_rate": 2.0,
+  "faces_detected_total": 184,
+  "swap_enabled": true,
+  "passthrough": false,
+  "region_parser": {
+    "enabled": true,
+    "cache_enabled": true,
+    "cache_hits": 171,
+    "cache_miss": 13,
+    "parse_ms_avg": 13.43
+  },
+  "output": "C:\\AI\\live-faceswap\\outputs\\delay_probe_0.mp4",
+  "mjpeg": {
+    "url": "http://127.0.0.1:13011/stream",
+    "snapshot_url": "http://127.0.0.1:13011/snapshot.jpg",
+    "clients": 0,
+    "encode_ms_avg": 3.26,
+    "encode_ms_p95": 3.44
+  },
+  "fine_timing": null,
+  "note": "视觉质量需人工判读（待你看），此文件只记录性能与命中情况",
+  "running": false
+}

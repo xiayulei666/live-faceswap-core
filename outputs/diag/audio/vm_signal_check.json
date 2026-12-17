@@ -1,0 +1,26 @@
+{
+  "B1_变声送出": {
+    "rms": 0.050069,
+    "peak": 0.600037,
+    "dbfs": -26.0,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\vm_Voicemeeter_Out_B1_VB-Audio_Vo.wav",
+    "samples": 131072
+  },
+  "A1_物理输出母线": {
+    "rms": 2.4e-05,
+    "peak": 3.1e-05,
+    "dbfs": -92.4,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\vm_Voicemeeter_Out_A1_VB-Audio_Vo.wav",
+    "samples": 131072
+  },
+  "A2_物理输出母线": {
+    "rms": 2.4e-05,
+    "peak": 3.1e-05,
+    "dbfs": -92.4,
+    "file": "C:\\AI\\live-faceswap\\outputs\\diag\\audio\\vm_Voicemeeter_Out_A2_VB-Audio_Vo.wav",
+    "samples": 131072
+  },
+  "blocks_before": 2836,
+  "blocks_after": 2884,
+  "blocks_delta": 48
+}
