@@ -13,7 +13,7 @@
 >
 > - **本仓库可以单独用**：只做换脸，不依赖变声仓库。控制台第三栏保留了「变声遥控」界面（`scripts/voice_control.py` + `scripts/voice_rvc.py`）：
 >   装好 [rvc-voice-changer](https://github.com/xiayulei666/rvc-voice-changer) 并启动它的服务（14101）即自动连上；
->   **没装时第三栏显示「不可用 / 未连接」，换脸管线与控制台其它功能完全不受影响**。
+>   **没装时第三栏状态显示「变声：未运行（变声服务没起来）」，换脸管线与控制台其它功能完全不受影响**。
 > - 想把「脸」和「声」接成同一条直播链路（同一个控制台、同一套启停 / 看门狗、唇音对齐）→ 用整合版
 >   [face-swap-voice-changer](https://github.com/xiayulei666/face-swap-voice-changer)。
 
@@ -150,7 +150,7 @@ Web 控制台 `scripts/webui.py`（默认 `http://127.0.0.1:13008/`）负责启�
 - **怎么接上**：按 rvc-voice-changer 的 [requirement.md](https://github.com/xiayulei666/rvc-voice-changer/blob/main/requirement.md) 放好模型、
   跑一次它的 `install_env.bat`，再双击它的 `启动变声服务.bat`（14101 起来后本控制台自动连上）。
   声音还要经过 **Voicemeeter**（虚拟声卡，B1 母线）送给聊天 / 直播软件——把它的**麦克风**选成 `Voicemeeter Out B1` 才听得到变声后的声音。
-- **没装变声服务时**：第三栏显示「不可用 / 未连接」，换脸管线与控制台其它功能完全不受影响。
+- **没装变声服务时**：第三栏状态显示「变声：未运行（变声服务没起来）」（点启动会提示找不到变声服务），换脸管线与控制台其它功能完全不受影响。
 - **只想要脸**：留在本仓库即可，不需要安装 rvc-voice-changer。
 
 ## 合规与授权（必读）

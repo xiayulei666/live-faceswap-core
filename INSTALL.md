@@ -12,7 +12,7 @@
 > [rvc-voice-changer](https://github.com/xiayulei666/rvc-voice-changer)（本地 RVC v2 服务，端口 14101，
 > 带自己的 `install_env.bat` / `requirement.md`），**两个交付包都不含变声模型与变声代码**。
 > 启动它的 `启动变声服务.bat` 后，本控制台第三栏自动连上（14101）；
-> 没有它 → 页面显示「变声不可用 / 未连接」，**换脸部分完全不受影响**。
+> 没有它 → 第三栏状态显示「变声：未运行（变声服务没起来）」，**换脸部分完全不受影响**。
 > 另外还需要装 **Voicemeeter**（VB-Audio）才有 B1 母线（变声的声音从那里出去）。
 
 ---
@@ -146,7 +146,7 @@ py -3.12 -m venv .venv
 | 页面提示「虚拟摄像头预览没开」但明明开了 | 看是「推流」还是「回路」没开；现在推流会自动带起回路，进程死了看门狗会拉回 |
 | 帧率只有 6~7 | 页面 FPS 是 30 帧滚动平均；看「累计帧数 ÷ 时间」。另外确认没人在旁边跑 GPU 任务 |
 | 摄像头被占用 / native 崩 0xC0000102 | 同一个摄像头被两个管线同时用 → 先 `stop_webui.bat` 再起 |
-| 变声栏提示「变声不可用 / 未连接」或下拉框是空的 | 没装或没启动变声服务 → 安装 [rvc-voice-changer](https://github.com/xiayulei666/rvc-voice-changer) 并运行它的 `启动变声服务.bat`（14101）；见本页开头的说明 |
+| 第三栏状态显示「变声：未运行（变声服务没起来）」或音色下拉框是空的 | 没装或没启动变声服务 → 安装 [rvc-voice-changer](https://github.com/xiayulei666/rvc-voice-changer) 并运行它的 `启动变声服务.bat`（14101）；见本页开头的说明 |
 | 变声启动了但对方听到的是原声 | 直播软件里的**麦克风**没选成 `Voicemeeter Out B1`（虚拟摄像头不带声音，这一步必须手动选） |
 | 变声启动失败：提示 Voicemeeter 没在跑 | 没有 B1 母线 → 点页面上的「启动 Voicemeeter」或手动开 Voicemeeter |
 
